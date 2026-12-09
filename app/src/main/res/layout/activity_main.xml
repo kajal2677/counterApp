@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:textAlignment="gravity"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtid"
+        android:layout_width="248dp"
+        android:layout_height="61dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginEnd="78dp"
+        android:background="#8BC34A"
+        android:text="counter app"
+        android:textAlignment="center"
+        android:textColorLink="#3E6214"
+        android:textSize="34sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.911"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btncount"
+        android:layout_width="221dp"
+        android:layout_height="156dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="336dp"
+        android:layout_marginEnd="38dp"
+        android:layout_marginBottom="242dp"
+        android:text="count"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.472"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtid"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/textcount"
+        android:layout_width="241dp"
+        android:layout_height="171dp"
+        android:gravity="center"
+        android:text="00"
+        android:textColor="#ED2E2C2C"
+        android:textSize="150sp"
+        app:layout_constraintBottom_toTopOf="@+id/btncount"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtid"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <Button
+        android:id="@+id/resetbutton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="157dp"
+        android:layout_marginTop="61dp"
+        android:layout_marginEnd="144dp"
+        android:layout_marginBottom="37dp"
+        android:text="Reset"
+        android:textSize="35sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btncount" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
